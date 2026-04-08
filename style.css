@@ -1,0 +1,175 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;    
+  background: linear-gradient(-45deg, #1a1a1a, #3a0ca3, #7209b7, #000000);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  padding: 0; 
+  box-sizing: border-box;
+  overflow-x: hidden; 
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+body #firstheading{
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    color: #f5c542;
+    text-shadow: 0 0 10px #7209b7, 0 0 20px #3a0ca3;
+    margin-top: 50px;
+}
+.card-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0; 
+    gap: 20px;      
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+.card1,
+.card2,
+.card3{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    width: 300px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+.card1:hover,
+.card2:hover,
+.card3:hover{
+    transform: scale(1.05);
+}
+.card1 h6,
+.card2 h6,
+.card3 h6{
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+.card1 h6{
+  color: red;
+}
+.card2 h6{
+  color: rgb(47, 211, 14);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  max-width: 90vw;  
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(245,197,66,0.5);
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(245,197,66,0.3); 
+  transition: all 0.4s ease-in-out;   
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  margin-top: 20px; 
+}
+form:hover{      
+    
+}
+
+#Item-detail,
+#Item-amount {
+  padding: 10px 15px;             
+  border-radius: 12px;            
+  border: 2px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.05);      
+  color: #ffffff;
+  font-size: 16px;
+  outline: none;                   
+  transition: 0.3s ease all;      
+}
+
+#Item-detail:focus,
+#Item-amount:focus {
+  border-color: #f5c542;           
+  background: rgba(255,255,255,0.15);  
+  box-shadow: 0 0 10px rgba(245,197,66,0.5); 
+  
+}
+form button{
+    padding: 8px 40px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    transition: all 0.3s ease-in-out;
+}
+form button:focus{
+  border-color: #f5c542;           
+  background: rgba(255,255,255,0.15);  
+  box-shadow: 0 0 10px rgba(245,197,66,0.5); 
+}
+#list {
+  margin-top: 40px; 
+  width: 100%;
+  max-width: 450px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  height: calc(100vh - 400px); 
+  background: rgba(255, 255, 255, 0.08); 
+  backdrop-filter: blur(15px); 
+  color: #ffffff;          
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#list h6 {
+  font-family: 'DM Serif Display', serif; 
+  font-size: 28px;
+  font-weight: 500;
+  color: #f5c542; 
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* Agar tu number ko alag span me show karna chahe */
+#list h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff; 
+  margin-right: 10px;
+  letter-spacing: 2px;
+}
+#list:hover {
+    background: rgba(255, 255, 255, 0.12);  
+    backdrop-filter: blur(18px);         
+    border: 1px solid rgba(245,197,66,0.5);
+    box-shadow: 0 8px 25px rgba(245,197,66,0.3); 
+    transition: all 0.4s ease-in-out;      
+}

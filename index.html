@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Prata&family=DM+Serif+Display&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <h1 id="firstheading">Store Management System</h1>
+
+    <div class="card-container">
+      <div class="card1">
+        <h6>Total Expense</h6>
+        <h1 id="total-expen" class="total-expen">0</h1>
+      </div>
+      <div class="card2">
+        <h6>Total Income</h6>
+        <h1 id="total-income" class="total-income">0</h1>
+      </div>
+      <div class="card3">
+        <h6>Total Profit</h6>
+        <h1 id="total-pro">0</h1>
+      </div>
+    </div>
+
+    <form onsubmit="addData();return false;">
+      <label for="Item-detail">
+        Detail : <input type="text" name="" id="Item-detail"/>
+      </label>
+      <br />
+      <label for="Item-amount">
+        Amount : <input type="text" name="" id="Item-amount" />
+      </label>
+      <br />
+      <button type="submit">Add</button>
+    </form>
+    <div id="list"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
